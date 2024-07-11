@@ -1,0 +1,15 @@
+#Welcome to the rajan wiki!
+# INRODUCTION
+I AM RAJANPREET SINGH STUDENT OF INFORMATIONAL TECHNOLOGY IN B.TECH. ALWAYS CURIOUS TO LEARN NEW THINGS 
+# **POWER SKILLS**
+
+***
+* Quick thinker to make new ideas 
+* curious and creative
+* Always read to do new things
+# **EDUCATION**
+
+***
+## SECONADARY EDUCATION
+1. PIONEER CONVENT SCHOOL 
+1. NOW PURSING B.TECH IN GNDEC
